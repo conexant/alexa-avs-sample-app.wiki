@@ -14,7 +14,6 @@ The first thing we’ll need to do is install *Raspbian Jessie* on our Pi. The e
 **What is NOOBS**?  
 NOOBS is an easy operating system installer which contains Raspbian. It also provides a selection of alternative operating systems which are then downloaded from the internet and installed.
 
-**NOTE:** If you already have Raspbian Jessie installed on your Pi, you may skip to [*Step 2 - Installing utilities - SSH, VNC Server, VLC, Node*](#2---installing-utilities---ssh-vnc-server-vlc-node) below.
 
 ---
 
