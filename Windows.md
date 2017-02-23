@@ -85,7 +85,7 @@ Make note of the following parameters. You'll need these in a minute or two.
 
 1. Download and install [OpenSSL](http://slproweb.com/products/Win32OpenSSL.html).
 2. Add the OpenSSL `bin` folder to the Windows PATH (see environment variables).
-3. Edit the `ssl.cnf` configuration file with your favorite text editor. Replace any placeholder values that start with `YOUR_`.  
+3. Change directories to `{REFERENCE_IMPLEMENTATION}\samples\javaclient` and open `ssl.cnf` with your favorite text editor. Replace all placeholder values that start with `YOUR_`.  
    **Note:** `countryName` must be two characters (e.g. US). If it is not two characters, certificate creation will fail. Additionally, if you will be accessing your device from any IP or DNS entry besides localhost (127.0.0.1 or 10.0.2.2), you must add the additional IP or or DNS entries to `[alt_names]`. One situation where you will need to add entries to `[alt_names]` is if you are going to authenticate using an Android or iOS companion app from a device instead of from the Android or iOS emulators on the same machine as the Node.js server and sample app.
 4. Open a command prompt.
 5. Change directories to `{REFERENCE_IMPLEMENTATION}\samples\javaclient`.
