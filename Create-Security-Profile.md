@@ -62,9 +62,7 @@ You are now ready to generate self-signed certificates.
 
 ### 6.2 - Enable Security Profile
 
-1. Open a web browser, and visit [https://developer.amazon.com/lwa/sp/overview.html](https://developer.amazon.com/lwa/sp/overview.html).
-![](assets/avs-lwa-new-security-profile.png)
-
+1. Open a web browser, and visit [https://developer.amazon.com/lwa/sp/overview.html](https://developer.amazon.com/lwa/sp/overview.html).  
 2. Near the top of the page, select the security profile you created earlier from the drop down menu and click **Confirm**.
 ![](assets/avs-lwa-choose-security-profile.png)
 3. Enter a privacy policy URL beginning with http:// or https://. For this example, you can enter a fake URL such as http://example.com.
