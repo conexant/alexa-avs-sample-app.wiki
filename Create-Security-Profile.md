@@ -1,70 +1,59 @@
 ### Register your product and create a security profile.
 
-After you've registered for an Amazon developer account, you'll need to create an Alexa device and security profile. Make note of the following parameters `ProductID` (also known as Device Type ID), `ClientID`, and `ClientSecret` -- you'll need these while setting up the project. 
+After you've registered for an Amazon developer account, you'll need to create an Alexa device and security profile. Make note of the following parameters `ProductID` (also known as Device Type ID), `ClientID`, and `ClientSecret` -- you'll need these later.
 
 1. Login to Amazon Developer Portal - [developer.amazon.com](https://developer.amazon.com/login.html)
 2. Click on Apps & Services tab -> Alexa -> Alexa Voice Service -> Get Started
 ![](assets/avs-navigation-new.png)
-3. In the Register a Product Type menu, select **Device**.
+3. Click the **Register a Product Type** drop-down menu, and select **Device**.
 	![](assets/avs-choose-device.png)
-4. Fill in and save the following values:
+4. Fill-in these values and save:
 
 **Device Type Info**
 
-1. Device Type ID: provide a simple identifier for your product.
-2. Display Name: the display name in the developer portal, as well as the name that will be provided to your users when they register the product with Amazon.
+1. Device Type ID - Provide a simple identifier for your product.
+2. Display Name - The display name in the developer portal, and what is displayed to users when they register the product with Amazon.
 3. Click **Next**
 
 ![](assets/avs-device-type-info.png)
 
 **Security Profile**
 
-1. Click on the Security Profile drop down and choose “**Create a new profile**”
+1. Click the **Security Profile** drop down and choose **Create a new profile**.
 	![](assets/avs-create-new-security-profile.png)
 
-2. **General Tab**  
-	- **Security Profile Name**: Alexa Voice Service Sample App Security Profile
-	- **Security Profile Description**: Alexa Voice Service Sample App Security Profile Description
-	- Click **Next**
+2. Enter a name and description for your security profile, then click **Next**. For example:
+	 - **Security Profile Name**: Alexa Voice Service Sample App Security Profile
+	 - **Security Profile Description**: Alexa Voice Service Sample App Security Profile Description
 
 	![](assets/avs-security-profile.png)
 
    **Note:** These are suggested values. You provide custom information for **Security Profile Name** and **Security Profile Description**.
 
-   Client ID and Client Secret will be generated for you.
+   A **Client ID** and **Client Secret** will be generated for you.
 
-![](assets/avs-security-profile-creds.png)
+   ![](assets/avs-security-profile-creds.png)
 
-3. Now click on the **Web Settings Tab**
-	- Make sure the security profile you just created is selected in the drop-down menu, then click the **"Edit"** button.
+3. Now click on the **Web Settings Tab**. Make sure the security profile you just created is selected in the drop-down menu, then click the **"Edit"** button.
 
-	![](assets/avs-web-settings.png)
-	- **Allowed Origins**: Click "**Add Another**" and then enter **https://localhost:3000** in the text field that appears.
-	- **Allowed Return URLs**: Click "Add Another" and then enter **https://localhost:3000/authresponse** in the text field that appears.
-	- Click **Next**
+	 ![](assets/avs-web-settings.png)  
 
-![](assets/avs-web-settings-filled.png)
+	 - **Allowed Origins**: Click "**Add Another**" and then enter **https://localhost:3000** in the text field that appears.
+	 - **Allowed Return URLs**: Click "Add Another" and then enter **https://localhost:3000/authresponse** in the text field that appears.
+	 - Click **Next**
+
+   ![](assets/avs-web-settings-filled.png)
 
 **Device Details**
 
-1. Image: Save the following test image to your computer (or use your own), then upload it:
+1. Image - Save the following test image to your computer (or use your own), then upload it:
 ![](https://developer.amazon.com/public/binaries/content/gallery/developerportalpublic/solutions/alexa/alexa-voice-service/images/reference-implementation-image.png)
-2. Category: **Other**
-3. Description: **Alexa Voice Service sample app test**
-4. What is your expected timeline for commercialization?: **Longer than 4 months / TBD**
-5. How many devices are you planning to commercialize?: **0**
-6. Click **Next**
+2. Category - **Other**
+3. Description - **Alexa Voice Service sample app test**
+4. Do you have plans to make your product available to the general public? - **No**  
+5. Click **Next**
 
 ![](assets/avs-device-details-filled.png)
-
-**Amazon Music**
-
-1. Enable Amazon Music?: No (You may optionally select Yes and fill in the required fields if you want to experiment with Amazon Music. However, Amazon Music is not required for basic use of AVS).
-2. Click the Submit button
-
-![](assets/avs-amazon-music.png)
-
-![](assets/avs-your-device.png)
 
 You are now ready to generate self-signed certificates.
 
