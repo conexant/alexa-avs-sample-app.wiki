@@ -5,11 +5,6 @@ This project provides a step-by-step walkthrough to help you build a **hands-fre
 *NEW!* - [Click here](Conexant2Mic-Raspberry-Pi) for instructions to build the AVS Prototype using a Raspberry Pi and the Conexant 2-Mic Development Kit for Amazon AVS
 
 ---
-## What is AVS?
-
-[Alexa Voice Service](https://developer.amazon.com/avs) (AVS)  is Amazon’s intelligent voice recognition and natural language understanding service that allows you as a developer to voice-enable any connected device that has a microphone and speaker.
-
----
 
 ## What's new?
 
