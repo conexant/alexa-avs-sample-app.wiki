@@ -276,3 +276,7 @@ You're now ready to talk to Alexa. Go to "[Step 7 - Talk to Alexa](#7---talk-to-
 4. The **previous**, **play/pause**, and **next** buttons demonstrate music button events. Music button events allow you to initiate changes in the playback stream without having to speak to Alexa. For example, you can press the **play/pause** button to pause and restart a track of music. To demonstrate the **play/pause** button, you can speak the following command: **Play DC101 on iHeartRadio**, then press the **play/pause** button. The music will pause in response to the button press. Press the **play/pause** button again to restart the music.
 
 ---
+
+## 8 - How to Log Out of the Sample App  
+
+See [Sample App Log Out Instructions](Sample-App-Log-Out-Instructions).

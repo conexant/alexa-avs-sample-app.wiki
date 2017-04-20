@@ -13,7 +13,7 @@
 
 This guide provides step-by-step instructions for setting up AVS on a **Raspberry Pi**. It demonstrates how to access and test AVS using our Java sample app (running on a Raspberry Pi), a Node.js server, and a third-party wake word engine. You will use the Node.js server to obtain a Login with Amazon (LWA) authorization code by visiting a website using your Raspberry Pi's web browser.
 
-For instructions on how to set it up on [Mac](Mac), [Linux](Linux) or [Windows](Windows), please see our [wiki]().
+For instructions on how to set it up on [Mac](Mac), [Linux](Linux) or [Windows](Windows), please see our [wiki](Home).
 
 ---
 
@@ -226,6 +226,11 @@ If you prefer, you can also click on the "Listen" button, instead of using the w
 
 ---
 
-### Step 9: (Optional): Go headless and get rid of the monitor, keyboard, and mouse
+### Step 9: How to Log Out of the Sample App  
+
+See [Sample App Log Out Instructions](Sample-App-Log-Out-Instructions).
+
+---
+### Step 10: (Optional): Go headless and get rid of the monitor, keyboard, and mouse
 
 Now that you've got your AVS prototype running, you may want to get rid of the monitor, keyboard and mouse. You can do that by using SSH and VNC. Follow the instructions to [setup SSH and VNC](Setup-SSH-&-VNC).
