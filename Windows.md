@@ -6,7 +6,8 @@
 4. [Generate Self-signed Certificates](#4---generating-self-signed-certificates)
 5. [Choose your authentication method](#5---choose-your-authentication-method) - [Node](#5a---build-and-run-a-nodejs-server-authentication)/[Android](#5b---build-and-run-an-android-companion-app-authentication)/[iOS](#5c---build-and-run-an-ios-companion-app-for-authentication)
 6. [Run the Sample App](#6---run-the-sample-app)
-7. [Talk to Alexa](#7---talk-to-alexa)
+7. [Talk to Alexa](#7---talk-to-alexa)  
+8. [Log Out Instructions](#8---how-to-log-out-of-the-sample-app)
 
 ---
 
