@@ -8,7 +8,7 @@ This project provides a step-by-step walkthrough to help you build a **hands-fre
 
 ## What's new?  
 
-**April 19, 2017:**  
+**April 20, 2017:**  
 
 *Updates*  
 
@@ -75,7 +75,7 @@ You can set up this project on the following platforms. Please choose the platfo
 
 ---
 
-## Contribute 
+## Contribute
 
 * Want to report a bug or request an update to the documentation? See [CONTRIBUTING.md](https://github.com/alexa/alexa-avs-sample-app/blob/master/CONTRIBUTING.md).  
 * Have questions or need help building the sample app? Open a [new issue](https://github.com/alexa/alexa-avs-sample-app/issues/new).
