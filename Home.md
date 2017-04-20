@@ -33,20 +33,6 @@ This project provides a step-by-step walkthrough to help you build a **hands-fre
 
 * To log out of the java sample app you must delete your `refresh_tokens` file in the `/samples/companionService` folder. Otherwise, the sample app will authenticate on each reboot. [Click here for log out instructions](Sample-App-Log-Out-Instructions).
 
-**January 30, 2017:**
-
-The AVS java sample app has been updated with the following changes:
-
-1. Added support for the SetEndpoint directive.  
-[See sample code »](https://github.com/alexa/alexa-avs-sample-app/blob/master/samples/javaclient/src/main/java/com/amazon/alexa/avs/AVSController.java#L520)  
-[Read the docs »](https://developer.amazon.com/public/solutions/alexa/alexa-voice-service/reference/system#setendpoint)      
-2. Added support for the Settings Interface.  
-[See the code »](https://github.com/alexa/alexa-avs-sample-app/blob/master/samples/javaclient/src/main/java/com/amazon/alexa/avs/AVSController.java#L371)  
-[Read the docs »](https://developer.amazon.com/public/solutions/alexa/alexa-voice-service/reference/settings)      
-3. Added locale switcher (en-US, en-GB, de-DE) to sample app user interface.  
-
-For information on how to update your client code, see [Preparing for Internationalization](https://developer.amazon.com/public/solutions/alexa/alexa-voice-service/reference/preparing-for-internationalization) on the Amazon Developer Portal.  
-
 ---
 
 ## Important considerations
