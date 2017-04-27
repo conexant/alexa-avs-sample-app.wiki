@@ -79,15 +79,22 @@ NOOBS is an easy operating system installer which contains Raspbian. It also pro
 More info: [raspberrypi.org](https://www.raspberrypi.org/help/noobs-setup/)
 
 **Using Win32DiskImager**
+
 1. Format the SD card. This can be done by going to the ‘Computer’ folder and right clicking on the SD card. Click ‘Format…’ to display the format options. When reformatting, make sure the File system is FAT32 or FAT.
 
-_Add Image here_
-2. Use the September 23, 2016 release of the Raspbian OS (Raspbian Jessie with PIXEL). This can be found at the following link: http://downloads.raspberrypi.org/raspbian/images/raspbian-2016-09-28/
+![](assets/format_sd_card_1.png) ![](assets/format_sd_card_2.png) 
+
+2. Use a Raspbian OS using kernel 4.4. The latest Raspbian OS can be found at the following location: https://www.raspberrypi.org/downloads/raspbian/ 
+
 3. Unzip and write the downloaded image to the SD card using Win32DiskImager. This tool can be found at the following link: https://sourceforge.net/projects/win32diskimager/
+
 4. Next, use Win32DiskImager to write the image to the SD card
-_Add image here_
+
+![](assets/write_Raspbian_OS.png) 
+
 Select the image file by clicking the Folder icon and select the device drive, making sure to point to the correct device. Click Write to write the image to the SD card. After the image has finished writing, put the SD card into the RPi.
-5. Once the SD card has the OS loaded, then set up AVS on the RPi3. Connect the RPi3 to a monitor, keyboard, and mouse. Instructions can be found at the following link: https://github.com/alexa/alexa-avs-sample-app/wiki/Raspberry-Pi 
+
+5. Once the SD card has the OS loaded, continue to the next sections.
 
 ---
 
@@ -126,7 +133,7 @@ Make note of the following parameters. You'll need these in [Step 5](Raspberry-P
 
 ---
 
-### Step 5: Clone the sample app from the Conexant GitHub
+### Step 5: Clone the sample app
 Open a terminal window and type the following:
 
 	git clone https://github.com/conexant/alexa-avs-sample-app.git
@@ -137,7 +144,7 @@ Open a terminal window and type the following:
 
 Before running the install script, you'll need to update it with the credentials you got in step 4 - `ProductID`, `ClientID`, `ClientSecret`. Type the following in **terminal**:
 
-	cd ~/Desktop/alexa-avs-sample-app
+	cd ~/alexa-avs-sample-app
 	nano automated_install.sh
 
 ![](assets/update-script.png)
@@ -174,6 +181,8 @@ When the wizard starts, go grab another drink - it takes about 30 minutes.
 
 ### Step 8: Building/Installing the Linux kernel
 
+**Note:** Confirm that the AVS is configured before installing the kernel.
+
 The linux kernel necessary for the 4-mic kit is located at [rpi-linux](https://github.com/conexant/rpi-linux) .
 
 After building and installing the driver, confirm that the /boot/config.txt file has the following parameters added:
@@ -183,7 +192,7 @@ After building and installing the driver, confirm that the /boot/config.txt file
 	dtparam=i2c_arm=on
 	program_usb_boot_mode=1
 	
-**Note:** To ensure audio playback is through the Conexant The default audio device should be disabled. Make the following change to the /boot/config.txt file.
+**Note:** To ensure audio playback is through the driver just built, the default audio device should be disabled. Make the following change to the /boot/config.txt file.
 
 	dtparam=audio=off
 	
@@ -206,10 +215,12 @@ Open a new terminal window and type the following command to run the LED server 
 	
 	cd ~/alexa-avs-sample-app/samples/tLED && sudo python tLEDServer.py
 
+---
+
 #### Terminal Window 2
 Open a new terminal window and type the following commands to bring up the web service which is used to authorize your sample app with AVS:
 
-	cd ~/Desktop/alexa-avs-sample-app/samples/companionService && npm start
+	cd ~/alexa-avs-sample-app/samples/companionService && npm start
 
 ![](assets/avs-pi-1.png)
 ![](assets/avs-pi-2.png)
@@ -228,7 +239,7 @@ First, configure the .asoundrc file with the correct settings.
 
 Open a new terminal window and type the following commands to run the sample app, which communicates with AVS:
 
-	cd ~/Desktop/alexa-avs-sample-app/samples/javaclient && mvn exec:exec
+	cd ~/alexa-avs-sample-app/samples/javaclient && mvn exec:exec
 
 ![](assets/avs-pi-3.png)
 
@@ -279,7 +290,7 @@ Open a new terminal window and use the following commands to bring up the wake w
 To run the embedded low-power **Sensory** wake word engine (on the Conexant CX20924), type -
 
 ```
-cd ~/Desktop/alexa-avs-sample-app/samples/wakeWordAgent/src
+cd ~/alexa-avs-sample-app/samples/wakeWordAgent/src
 sudo ./wakeWordAgent -e gpio
 ```
 
@@ -287,7 +298,7 @@ sudo ./wakeWordAgent -e gpio
 
 or, to run the high-performance **Sensory** wake word engine (on the Raspberry Pi), type -
 
-	cd ~/Desktop/alexa-avs-sample-app/samples/wakeWordAgent/src && ./wakeWordAgent -e sensory
+	cd ~/alexa-avs-sample-app/samples/wakeWordAgent/src && ./wakeWordAgent -e sensory
 
 ![](assets/avs-pi-7.png)
 
