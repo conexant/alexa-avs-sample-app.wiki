@@ -35,7 +35,7 @@ Before you get started, let's review what you'll need:
 
 This guide assumes that you've already setup your **Conexant AudioSmart 2-Mic Development Kit for Amazon AVS**. If you haven't setup your Development Kit, see the [Conexant Quick Start Guide](http://www.conexant.com/avs-support/DS20921_QuickStartGuide.pdf). When assembled, your setup should look like this:
 
-![](assets/conexant-pi-2.jpg)
+![](assets/conexant4mic-pi2-speaker.jpg)
 
 ---
 
