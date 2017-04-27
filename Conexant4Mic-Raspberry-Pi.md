@@ -9,7 +9,7 @@
 
 ## Overview
 
-![](assets/conexant-pi.png)
+![](assets/conexant-4mic-header.jpg)
 
 This guide provides step-by-step instructions for setting up an Alexa prototype using a **Conexant AudioSmart 4-Mic Development Kit for Amazon AVS** and a **Raspberry Pi**. It demonstrates how to access and test AVS using the Conexant development kit, our Java sample app (running on the Raspberry Pi), a Node.js server for authorization (running on the Raspberry Pi), and a third-party wake word engine that responds to "Alexa" (running on either the Development Kit or the Raspberry Pi).
 
@@ -34,7 +34,7 @@ Before you get started, let's review what you'll need:
 
 This guide assumes that you've already setup your **Conexant AudioSmart 4-Mic Development Kit for Amazon AVS**. If you haven't setup your Development Kit, see the **TBD** When assembled, your setup should look like this:
 
-![](assets/speaker_mounted.jpg)
+![](assets/speaker-mounted.jpg)
 
 ---
 
