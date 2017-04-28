@@ -2,8 +2,7 @@
 
 * [Overview](#overview)
 * [Required Hardware](#required-hardware)
-* [Prerequisites](#prerequisites)
-* [Step-by-step Guide](#lets-get-started)
+* [Setup Instructions](#setup-instructions)
 
 ---
 
@@ -23,12 +22,14 @@ Before you get started, let's review what you'll need:
 
 1. **Conexant AudioSmart 4-Mic Development Kit for Amazon AVS** - [Buy](http://www.conexant.com/amazon-avs/)
 2. **Raspberry Pi 2** - Buy at Amazon - [Pi 2](http://a.co/3B8FW4R)
-3. **Micro SD Card** (Minimum 8 GB) - You need an operating system to get started. NOOBS (New Out of the Box Software) is an easy-to-use operating system install manager for Raspberry Pi. The simplest way to get NOOBS is to buy an SD card with NOOBS pre-installed - [Raspberry Pi 8GB Preloaded (NOOBS) Micro SD Card](https://www.amazon.com/gp/product/B00ENPQ1GK/ref=oh_aui_detailpage_o01_s00?ie=UTF8&psc=1). Alternatively, you can download and install it on your SD card (follow instructions [here](#step-1-setting-up-your-pi)).
+3. **Micro SD Card** (Minimum 8 GB) - You need an operating system to get started. NOOBS (New Out of the Box Software) is an easy-to-use operating system install manager for Raspberry Pi. The simplest way to get NOOBS is to buy an SD card with NOOBS pre-installed - [Raspberry Pi 8GB Preloaded (NOOBS) Micro SD Card](http://a.co/g07k6hV). Alternatively, you can download and install it on your SD card (follow instructions [here](#step-2-setting-up-the-raspberry-pi)).
 4. **External Speaker** with 3.5mm audio cable - [Buy on Amazon](http://amzn.com/B007OYAVLI)
 5. A **USB Keyboard & Mouse**, and an external **HDMI Monitor** to connect to the Raspberry Pi.
-6. Internet connection (Ethernet or WiFi)
+6. Internet connection (Ethernet or WiFi) - For WiFi, you will need a USB WiFi Dongle
 
 ---
+
+# Setup Instructions
 
 ## Step 1: Setting up the Conexant AudioSmart 4-Mic Development Kit for Amazon AVS
 
@@ -84,7 +85,7 @@ More info: [raspberrypi.org](https://www.raspberrypi.org/help/noobs-setup/)
 
 ![alt-text-1](assets/format_sd_card_1.png) ![alt-text-2](assets/format_sd_card_2.png) 
 
-2. Use a Raspbian OS using kernel 4.4. The latest Raspbian OS can be found at the following location: https://www.raspberrypi.org/downloads/raspbian/ 
+2. Download a Raspbian OS using kernel 4.4. The latest Raspbian OS can be found at the following location: https://www.raspberrypi.org/downloads/raspbian/ 
 
 3. Unzip and write the downloaded image to the SD card using Win32DiskImager. This tool can be found at the following link: https://sourceforge.net/projects/win32diskimager/
 
@@ -118,7 +119,7 @@ Unless you already have one, go ahead and create a free developer account at [de
 ### Step 4: Create a device and security profile
 Follow the steps [here](Create-Security-Profile) to register your product and create a security profile.
 
-Make note of the following parameters. You'll need these in [Step 5](Raspberry-Pi#step-5-update-the-install-script-with-your-credentials) below.
+Make note of the following parameters. You'll need these in [Step 6](#step-6-update-the-install-script-with-your-credentials) below.
 
 * `ProductID` (also referred to as Device Type ID in the Amazon Developer Portal),
 * `ClientID`, and
@@ -188,7 +189,7 @@ The linux kernel necessary for the 4-mic kit is located at [rpi-linux](https://g
 After building and installing the driver, confirm that the /boot/config.txt file has the following parameters added:
 
 	dtoverlay=rpi-cxsmartspk-usb
-	dtoverlay=i2s_mmap
+	dtoverlay=i2s-mmap
 	dtparam=i2c_arm=on
 	program_usb_boot_mode=1
 	
