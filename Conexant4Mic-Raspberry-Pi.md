@@ -82,7 +82,7 @@ More info: [raspberrypi.org](https://www.raspberrypi.org/help/noobs-setup/)
 
 1. Format the SD card. This can be done by going to the ‘Computer’ folder and right clicking on the SD card. Click ‘Format…’ to display the format options. When reformatting, make sure the File system is FAT32 or FAT.
 
-![](assets/format_sd_card_1.png) ![](assets/format_sd_card_2.png) 
+![alt-text-1](assets/format_sd_card_1.png) ![alt-text-2](assets/format_sd_card_2.png) 
 
 2. Use a Raspbian OS using kernel 4.4. The latest Raspbian OS can be found at the following location: https://www.raspberrypi.org/downloads/raspbian/ 
 
