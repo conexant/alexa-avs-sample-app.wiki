@@ -1,15 +1,13 @@
-* [Home](https://github.com/alexa/alexa-avs-sample-app/wiki)
+* [Home](https://github.com/conexant/alexa-avs-sample-app/wiki)
 * **Step-by-step Guides**
-  * [Raspberry Pi](Raspberry-Pi)
-  * [Raspberry Pi + Conexant](Conexant2Mic-Raspberry-Pi)
-  * [Linux](Linux)
-  * [Mac](Mac)
-  * [Windows](Windows)
+  * [RPi2 + Conexant 4-mic](Conexant4Mic-Raspberry-Pi)
 * **Extra Credit**
   * [Setup SSH & VNC](Setup-SSH-&-VNC)
   * [Raspberry Pi FAQs](Raspberry-Pi--FAQs)
   * [Clearing Access Tokens](Clearing-Your-Access-Tokens)
 * **Resources**
+  * [TBD - Conexant AudioSmart™ 4-Mic Development Kit for Amazon AVS](http://www.conexant.com/amazon-avs/)
+  * [RPi Linux Driver for Conexant AudioSmart™ 4-Mic Development Kit for Amazon AVS](https://github.com/conexant/rpi-linux)
   * [Alexa Voice Service](https://developer.amazon.com/public/solutions/alexa/alexa-voice-service) &#x1f517;
   * [API Documentation](https://developer.amazon.com/public/solutions/alexa/alexa-voice-service/content/avs-api-overview) &#x1f517;
   * [Alexa Blog](https://developer.amazon.com/public/community/blog/tag/Alexa) &#x1f517;
