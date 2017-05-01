@@ -31,59 +31,13 @@ Before you get started, let's review what you'll need:
 
 # Setup Instructions
 
-## Step 1: Setting up the Conexant AudioSmart 4-Mic Development Kit for Amazon AVS
-
-This guide assumes that you've already setup your **Conexant AudioSmart 4-Mic Development Kit for Amazon AVS**. If you haven't setup your Development Kit, see the **TBD** When assembled, your setup should look like this:
-
-![](assets/speaker-mounted.jpg)
-
----
-
-## Step 2: Setting up the Raspberry Pi
-
-**Using NOOBS** 
-
-Next we’ll need to install *Raspbian Jessie* on our Raspberry Pi. The easiest way to do that is by downloading **NOOBS**.
-
-**What is NOOBS**?
-NOOBS is an easy operating system installer which contains Raspbian. It also provides a selection of alternative operating systems which are then downloaded from the internet and installed.
-
-#### Downloading NOOBS
-
-**NOTE**: If you have a micro SD card that came with NOOBS pre-installed, make sure it has *Raspbian Jessie* available as one of the install options. If not, follow the steps below to download the latest version of NOOBS.
-
-1. Download the latest NOOBS zip file - [downloads.raspberrypi.org/NOOBS_latest](https://downloads.raspberrypi.org/NOOBS_latest)
-2. Format the SD card using [SD Formatter](https://www.raspberrypi.org/documentation/installation/noobs.md)
-3. After your SD card has been formatted, drag all the files from the extracted NOOBS folder and drop them onto the SD card.
-
-#### Installing Raspbian Jessie
-1. Insert your micro SD card with NOOBS pre-installed into the micro SD card slot on your Pi.
-2. Plug in your USB keyboard and mouse.
-3. Connect your monitor using the HDMI port.
-
-####  Booting up the Raspberry Pi
-
-1. Plug in the USB power cable to your Pi.
-2. Your Pi will boot, and a window will appear with a list of different operating systems that you can install.
-3. Tick the box next to **Raspbian** and click on **Install**. Make sure it is Debian Jessie, and not Debian Wheezy.
-
-	![](assets/noobs-setup-jessie.png)
-
-4. Raspbian will run through its installation process.
-**Note:** This may take a while - get a cup of coffee (maybe brew a pot -- tea is an acceptable alternative).
-5. When the installation is complete, the Raspberry Pi configuration menu (raspi-config) will load. Here you can set the time and date for your region and enable a Raspberry Pi camera board, or even create users. You can exit this menu using Tab on your keyboard to move to **Finish**.
-	![](assets/raspi-config.jpg)
-6. Once rebooted, login to your Pi. The default login for Raspbian is username **pi** with the password **raspberry**
-
-**NOTE:** To load the graphical user interface at any time type **startx** into the command line.
-
-More info: [raspberrypi.org](https://www.raspberrypi.org/help/noobs-setup/)
+## Step 1: Download and write the Raspbian OS to an SD card
 
 **Using Win32DiskImager**
 
 1. Format the SD card. This can be done by going to the ‘Computer’ folder and right clicking on the SD card. Click ‘Format…’ to display the format options. When reformatting, make sure the File system is FAT32 or FAT.
 
-![alt-text-1](assets/format_sd_card_1.png) ![alt-text-2](assets/format_sd_card_2.png) 
+![SD-card-format-1](assets/format_sd_card_1.png) ![SD-card-format-2](assets/format_sd_card_2.png) 
 
 2. Download a Raspbian OS using kernel 4.4. The latest Raspbian OS can be found at the following location: https://www.raspberrypi.org/downloads/raspbian/ 
 
@@ -95,7 +49,43 @@ More info: [raspberrypi.org](https://www.raspberrypi.org/help/noobs-setup/)
 
 Select the image file by clicking the Folder icon and select the device drive, making sure to point to the correct device. Click Write to write the image to the SD card. After the image has finished writing, put the SD card into the RPi.
 
-5. Once the SD card has the OS loaded, continue to the next sections.
+5. Once the SD card has the OS loaded, setup the hardware connections.
+
+---
+
+## Step 2: Setting up the Conexant AudioSmart 4-Mic Development Kit for Amazon AVS
+
+Make the hardware connections between the CX20924-EVK and the RPi2. If you haven't setup your Development Kit, see the **TBD**. 
+
+![](assets/Kit_final_2.jpg)
+
+1. Connect the cable assembly to the GPIO pins on the RPi. Align the sticker labeled ‘1’ with physical pin 1 on the RPi2.
+
+![](assets/Plugging IO to Pi 2.jpg)
+
+2. Connect output of 4-Mic processing signal
+
+	a. Use the USB cable to connect J4 on the CX20924 EVK board to an USB port on the RPi
+	
+	![](assets/Plugging_in_USB_2.jpg)
+	
+3. Connect the powered speakers to the LineOut port. 
+
+	a. Connect the 3.5mm jack from the powered speakers to J8 on the CX20924 EVK board. 
+	
+	![](assets/Plugging_in_Audio_2.jpg)
+	
+4. Using the HDMI and USB ports on the RPi2, connect the RPi to the monitor, keyboard, and mouse. 
+
+5. Connect the 5V supply to the J1 connector on the evaluation board. Use the +5V power supply included with the kit to power the CX20924 EVK board, Microphone / LED module, and the RPi2. 
+
+**Note:** Power to the RPi2 is provided from the CX20924 EVK and the Micro-USB power on the RPi2 is not used.
+
+![](assets/Module_Connected_17.jpg)
+
+When assembled, your setup should look like this:
+
+![](assets/speaker-mounted.jpg)
 
 ---
 
@@ -168,7 +158,7 @@ Now you're ready to run the automated install script. It will install all requir
 
 **Note:** The install script will install all project files in the folder that it is executed.
 
-To run the script, open **terminal** and navigate to the folder where the project was cloned. Then run the this command:
+To run the script, open **terminal** and navigate to the folder where the project was cloned. Then run the following command:
 
 	cd ~/alexa-avs-sample-app
 	chmod +x automated_install.sh
@@ -184,7 +174,7 @@ When the wizard starts, go grab another drink - it takes about 30 minutes.
 
 **Note:** Confirm that the AVS is configured before installing the kernel.
 
-The linux kernel necessary for the 4-mic kit is located at [rpi-linux](https://github.com/conexant/rpi-linux) .
+The linux kernel necessary for the 4-mic kit is located at [rpi-linux](https://github.com/conexant/rpi-linux) . Refer to the readme file for instruction on building/installing the kernel.
 
 After building and installing the driver, confirm that the /boot/config.txt file has the following parameters added:
 
@@ -320,16 +310,16 @@ Now you have a working hands-free AVS prototype!
 ### Step 10: Talk to Alexa
 You can now talk to Alexa by simply using the wake word "Alexa". Try the following -
 
-* Say "Alexa", then wait for the beep. Now ask "What time is it?"  
-* Say "Alexa", then wait for the beep. Now ask "What’s the weather in Las Vegas?"  
-* Say "Alexa", then wait for the beep. Now say "Set a timer for 5 seconds."  
-* Say "Alexa", then wait for the beep. Now say "Play Z100."  
-* Say "Alexa", then wait for the beep. Now say "Good afternoon."  
-* Say "Alexa", then wait for the beep. Now say "Tell me a joke?"  
-* Say "Alexa", then wait for the beep. Now ask "What’s the meaning of life?"  
-* Say "Alexa", then wait for the beep. Now say "Sing happy birthday."  
-* Say "Alexa", then wait for the beep. Now ask "What day of the week does Christmas fall on?"  
-* Say "Alexa", then wait for the beep. Now ask "Where were you born?"  
-* Say "Alexa", then wait for the beep. Now ask "Can you rap?"  
+* Say "Alexa", then ask "What time is it?"  
+* Say "Alexa", then ask "What’s the weather in Las Vegas?"  
+* Say "Alexa", then say "Set a timer for 5 seconds."  
+* Say "Alexa", then say "Play Z100."  
+* Say "Alexa", then say "Good afternoon."  
+* Say "Alexa", then say "Tell me a joke?"  
+* Say "Alexa", then ask "What’s the meaning of life?"  
+* Say "Alexa", then say "Sing happy birthday."  
+* Say "Alexa", then ask "What day of the week does Christmas fall on?"  
+* Say "Alexa", then ask "Where were you born?"  
+* Say "Alexa", then ask "Can you rap?"  
 
-If you prefer, you can also click on the "Listen" button, instead of using the wake word. Click the "Listen" button and wait for the audio cue before beginning to speak. It may take a second or two before you hear the audio cue.
+If you prefer, you can also click on the "Listen" button, instead of using the wake word. Click the "Listen" button and wait for the LED cue before beginning to speak. It may take a second or two before you see the LED cue.
