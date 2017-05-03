@@ -32,6 +32,16 @@ The first step is to review the logs. Run this command and keep an eye out for e
 mvn -X exec:exec
 ```  
 
+### Java Version issues
+
+If there is no version of Java installed, skip the first line in the following, or if the version is not 1.7.x you will have to find and remove the correct package.
+
+```
+sudo apt-get remove openjdk-7-jre-headless
+sudo apt-get install oracle-java8-set-default
+sudo apt-get install maven
+```
+
 ### Config Issues  
 
 * If you see `MalformedConfig` or `JsonParsing` exceptions, it is likely that your config file is broken. Open `/samples/javaclient/config.json` and verify that JSON is valid.  
