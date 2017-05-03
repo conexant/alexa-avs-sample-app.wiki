@@ -34,13 +34,16 @@ mvn -X exec:exec
 
 ### Java Version issues
 
+If `java -version` outputs another version than 1.8.0_xxx the Oracle Java installation failed, then run the following commands.
 If there is no version of Java installed, skip the first line in the following, or if the version is not 1.7.x you will have to find and remove the correct package.
-
 ```
 sudo apt-get remove openjdk-7-jre-headless
 sudo apt-get install oracle-java8-set-default
 sudo apt-get install maven
 ```
+Now you should have java 1.8._xxx installed, you will have to recompile the javaclient now.
+Open `/samples/javaclient/` and run the command `mvn install`
+
 
 ### Config Issues  
 
