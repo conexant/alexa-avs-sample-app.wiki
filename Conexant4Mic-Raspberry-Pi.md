@@ -14,8 +14,8 @@ Before you get started, let's review what you'll need:
 
 1. **Conexant AudioSmart™ 4-Mic Development Kit for Amazon AVS** - [Buy](http://www.conexant.com/amazon-avs/)
 2. **Raspberry Pi 2** - Buy at Amazon - [Pi 2](http://a.co/3B8FW4R)
-3. **Micro SD Card** (Recommended 16 GB) - You will need Raspbian Jessie with PIXEL, which you can download and install on your SD card (follow instructions [here](#step-1-Download-and-write-the-Raspbian-OS-to-an-SD-card)).
-4. **External Speaker** with 3.5mm audio cable - [Buy on Amazon](http://amzn.com/B007OYAVLI)
+3. **Micro SD Card** (Recommended 16 GB) - You will need Raspbian Jessie with PIXEL, which you can download and install on your SD card (follow instructions [here](#step-1-download-and-write-the-raspbian-os-to-an-sd-card)).
+4. **External Speaker** with 3.5mm audio cable - [Buy on Amazon](http://a.co/5AJw6Fb)
 5. A **USB Keyboard & Mouse**, and an external **HDMI Monitor** to connect to the Raspberry Pi 2.
 6. **Internet connection (Ethernet or WiFi)** - For WiFi, you will need a USB WiFi Dongle
 
@@ -244,7 +244,7 @@ Let's walk through the next few steps relevant to Window 3.
 
 1. A window should pop up with a message that says -
 
-	*Please register your device by visiting the following URL in a web browser and following the instructions: https://localhost:3000/provision/d340f629bd685deeff28a917. Would you like to open the URL automatically in your default browser?*
+	*Please register your device by visiting the following URL in a web browser and following the instructions: `https://localhost:3000/provision/d340f629bd685deeff28a917`. Would you like to open the URL automatically in your default browser?*
 
 	![](assets/avs_login_1.png)
 
