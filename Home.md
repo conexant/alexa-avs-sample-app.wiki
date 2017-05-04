@@ -1,17 +1,26 @@
 ## About the project
 
-This project provides a step-by-step walkthrough to help you build a **hands-free** [Alexa Voice Service](https://developer.amazon.com/avs) (AVS) prototype in 60 minutes, using wake word engines from [Sensory](https://github.com/Sensory/alexa-rpi) or [KITT.AI](https://github.com/Kitt-AI/snowboy). Now, in addition to pushing a button to "start listening", you can now also just say the wake word "Alexa", much like the Amazon Echo. You can find step-by-step instructions to set it up on [Raspberry Pi](Raspberry-Pi), [Mac](Mac), [Linux](Linux) or [Windows](Windows).
+This project provides a step-by-step walkthrough to help you build a **hands-free** [Alexa Voice Service](https://developer.amazon.com/avs) (AVS) prototype in 60 minutes, using wake word engines from [Sensory](https://github.com/Sensory/alexa-rpi) or [KITT.AI](https://github.com/Kitt-AI/snowboy). Now, in addition to pushing a button to "start listening", you can now also just say the wake word "Alexa", much like the [Amazon Echo](https://amazon.com/echo). You can find step-by-step instructions to set up the hands-free prototype with the Conexant AudioSmart 4-mic Development Kit for Amazon AVS [RPi2 + Conexant 4-mic](../../wiki/Conexant4Mic-Raspberry-Pi).
 
-*NEW!* - [Click here](Conexant2Mic-Raspberry-Pi) for instructions to build the AVS Prototype using a Raspberry Pi and the Conexant 2-Mic Development Kit for Amazon AVS
+*NEW!* - [Click here](../../wiki/Conexant4Mic-Raspberry-Pi) for instructions to build the AVS Prototype using a Raspberry Pi and the Conexant 4-Mic Development Kit for Amazon AVS
+
+[Click here](../../wiki/Conexant2Mic-Raspberry-Pi) for instructions to build the AVS Prototype using a Raspberry Pi and the Conexant 2-Mic Development Kit for Amazon AVS
 
 ---
 
-## What's new?  
+## What is AVS?
 
-**April 20, 2017:**  
+[Alexa Voice Service](https://developer.amazon.com/avs) (AVS) is Amazon’s intelligent voice recognition and natural language understanding service that allows you as a developer to voice-enable any connected device that has a microphone and speaker.
+
+---
+
+## What's new?
+
+**May 4th, 2017:**  
 
 *Updates*  
 
+* Conexant 4-mic Development Kit is now Available. [Click here](http://www.conexant.com/amazon-avs/ds20924/) 
 * The companion service persists refresh tokens between restarts. This means you won't have to authenticate each time you bring up the sample app. Read about the update on the [Alexa Blog »](https://developer.amazon.com/blogs/alexa/post/bb4a34ad-f805-43d9-bbe0-c113105dd8fd/understanding-login-authentication-with-the-avs-sample-app-and-the-node-js-server).  
 * The **Listen** button has been replaced with a microphone icon.  
 * The sample app uses new Alexa wake word models from KITT.ai.  
@@ -31,7 +40,7 @@ This project provides a step-by-step walkthrough to help you build a **hands-fre
 
 *Known Issues*
 
-* To log out of the java sample app you must delete your `refresh_tokens` file in the `/samples/companionService` folder. Otherwise, the sample app will authenticate on each reboot. [Click here for log out instructions](Sample-App-Log-Out-Instructions).
+* To log out of the java sample app follow these instructions: [Click here for log out instructions]((../../wiki/Sample-App-Log-Out-Instructions).
 
 ---
 
@@ -53,15 +62,13 @@ This project provides a step-by-step walkthrough to help you build a **hands-fre
 
 You can set up this project on the following platforms. Please choose the platform you'd like to set this up on -
 
-* [Raspberry Pi](../Raspberry-Pi), or
-* [Linux](../Linux), or
-* [Mac](../Mac), or
-* [Windows](../Windows)
-* *New!* [Raspberry Pi + Conexant 2-Mic Development Kit for Amazon AVS](../Conexant2Mic-Raspberry-Pi)
+* *NEW* [Raspberry Pi + Conexant 4-Mic Development Kit for Amazon AVS](../../wiki/Conexant4Mic-Raspberry-Pi), or
+* [Raspberry Pi + Conexant 2-Mic Development Kit for Amazon AVS](../../wiki/Conexant2Mic-Raspberry-Pi)
 
 ---
 
-## Contribute
+## Contribute 
 
 * Want to report a bug or request an update to the documentation? See [CONTRIBUTING.md](https://github.com/alexa/alexa-avs-sample-app/blob/master/CONTRIBUTING.md).  
-* Have questions or need help building the sample app? Open a [new issue](https://github.com/alexa/alexa-avs-sample-app/issues/new).
+* Have questions or need help building the sample app? Open a [new issue](https://github.com/conexant/alexa-avs-sample-app/issues/new).
+
