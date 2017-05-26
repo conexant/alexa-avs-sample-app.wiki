@@ -13,7 +13,7 @@ When finished, you'll have a fully functioning Amazon AVS prototype that uses th
 Before you get started, let's review what you'll need:
 
 1. **Conexant AudioSmart™ 4-Mic Development Kit for Amazon AVS** - [Buy](http://www.conexant.com/amazon-avs/)
-2. **Raspberry Pi 2** - Buy at Amazon - [Pi 2](http://a.co/3B8FW4R)
+2. **Raspberry Pi 2** - Buy at Amazon - [RPi 2](http://a.co/3B8FW4R)
 3. **Micro SD Card** (Recommended 16 GB) - You will need Raspbian Jessie with PIXEL, which you can download and install on your SD card (follow instructions [here](#step-1-download-and-write-the-raspbian-os-to-an-sd-card)).
 4. **External Speaker** with 3.5mm audio cable - [Buy on Amazon](http://a.co/5AJw6Fb)
 5. A **USB Keyboard & Mouse**, and an external **HDMI Monitor** to connect to the Raspberry Pi 2.
@@ -40,9 +40,11 @@ Before you get started, let's review what you'll need:
 
 ![](assets/write_Raspbian_OS.png) 
 
-	a. Select the path to choose an image by clicking the subdirectory icon in the **Image File** field.
-	b. Select the device drive in the **Device** drop down menu to write the Raspbian OS.
-	c. Click **Write** to write the image to the SD card.
+<pre>
+	a. Select the path to choose an image by clicking the subdirectory icon in the <b>Image File</b> field.
+	b. Select the device drive in the <b>Device</b> drop down menu to write the Raspbian OS.
+	c. Click <b>Write</b> to write the image to the SD card.
+</pre>
 
 5. After the image has finished writing, insert the microSD card into the RPi 2.
 
@@ -77,6 +79,7 @@ Make the following hardware connections between the CX20924 EVK board, the Micro
 ![](assets/Module_Connected_17.jpg)
 
 When assembled, your setup should look like this:
+
 **Note:** The unit should be placed on top of the speakers, with some material, such as putty or foam, in between to minimize vibrations from the speaker.
 
 ![](assets/speaker-mounted.jpg)
@@ -126,7 +129,7 @@ Prior to completing the steps described in this section, the following tasks sho
 * LAN or WiFi connection has been established
 * Hardware setup complete
 
-Open a terminal window and type the following:
+Send the following command to clone the repository from the Conexant GitHub:
 
 	git clone https://github.com/conexant/alexa-avs-sample-app.git
 
@@ -171,13 +174,21 @@ You'll be prompted to answer a few simple questions. These help to ensure that y
 
 When the wizard starts, go grab another drink - it takes about 30 minutes.
 
+---
+
 ### Step 8: Building/Installing the Linux Kernel
 
-**Note:** Before installing the kernel, the microSD card should have completed the Amazon AVS setup.
+Prior to completing the steps described in this section, the following tasks should be completed:
+
+* Before installing the kernel, the microSD card should have completed the AVS setup.
 
 The linux kernel with the necessary drivers for the Conexant AudioSmart™ 4-Mic Development Kit for Amazon AVS is located at [rpi-linux](https://github.com/conexant/rpi-linux) . Refer to the README.md for instructions on building/installing the kernel.
 
-After building and installing the driver, confirm that the /boot/config.txt file has the following parameters added:
+After the installation of the kernel is complete, edit the /boot/config.txt file. On the RPi 2, send the following command to edit the file:
+	
+	sudo pico /boot/config.txt
+
+In the text editor, add the following options:
 
 	dtoverlay=rpi-cxsmartspk-usb
 	dtoverlay=i2s-mmap
@@ -189,6 +200,8 @@ After building and installing the driver, confirm that the /boot/config.txt file
 	dtparam=audio=off
 	
 **Note:** After the /boot/config.txt file is changed, reboot the device.
+
+---
 
 ### Step 9: Run your LED server, Node.js service, sample app, wake word engine, and recordingAgent
 
@@ -206,6 +219,8 @@ Alternatively, these windows can be opened manually. See the following for more 
 5. **Terminal Window 5**: to run the recordingAgent, which sends audio content continuously to the sample app
 
 **Note:** These commands should be run in this order.
+
+---
 
 #### Terminal Window 1
 Open a new terminal window and type the following command to run the LED server.
@@ -298,6 +313,8 @@ or, to run the high-performance **Sensory** wake word engine (on the Raspberry P
 	cd ~/alexa-avs-sample-app/samples/wakeWordAgent/src && ./wakeWordAgent -e sensory
 
 ![](assets/avs-pi-7.png)
+
+---
 
 #### Terminal Window 5
 Open a new terminal window and type the following command to run the recordingAgent, which sends the processed microphone signals to the javaclient:
