@@ -31,8 +31,8 @@ Before you get started, let's review what you'll need:
 
 ![](assets/format_sd_card_3.png) 
 
-2. Use a Raspbian Jessie using kernel 4.4. Use the version with the PIXEL desktop. The latest Raspbian OS can be found at the following location: 
-	https://www.raspberrypi.org/downloads/raspbian/
+2. Use the Raspbian Jessie OS using kernel 4.4. Use the version with the PIXEL desktop. The Raspbian Jessie 
+OS can be found at the following location: http://downloads.raspberrypi.org/raspbian/images/raspbian-2017-07-05/
 
 3. Unzip and write the downloaded image to the SD card using Win32DiskImager. This tool can be found at the following link: https://sourceforge.net/projects/win32diskimager/
 
@@ -41,9 +41,9 @@ Before you get started, let's review what you'll need:
 ![](assets/write_Raspbian_OS.png) 
 
 <pre>
-	a. Select the path to choose an image by clicking the subdirectory icon in the <b>Image File</b> field.
-	b. Select the device drive in the <b>Device</b> drop down menu to write the Raspbian OS.
-	c. Click <b>Write</b> to write the image to the SD card.
+a. Select the path to choose an image by clicking the subdirectory icon in the <b>Image File</b> field.
+b. Select the device drive in the <b>Device</b> drop down menu to write the Raspbian OS.
+c. Click <b>Write</b> to write the image to the SD card.
 </pre>
 
 5. After the image has finished writing, insert the microSD card into the RPi 2.
