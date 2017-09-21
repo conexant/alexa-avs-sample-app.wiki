@@ -31,8 +31,7 @@ Before you get started, let's review what you'll need:
 
 ![](assets/format_sd_card_3.png) 
 
-2. Use the Raspbian Jessie OS using kernel 4.4. Use the version with the PIXEL desktop. The Raspbian Jessie 
-OS can be found at the following location: http://downloads.raspberrypi.org/raspbian/images/raspbian-2017-07-05/
+2. Download the Raspbian Jessie OS. The zip file is located at the following link: http://downloads.raspberrypi.org/raspbian/images/raspbian-2017-07-05/
 
 3. Unzip and write the downloaded image to the SD card using Win32DiskImager. This tool can be found at the following link: https://sourceforge.net/projects/win32diskimager/
 
